@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đăng Nhập — AURA SOUND</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=Playfair+Display:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link rel="stylesheet" href="style/dangnhap.css" />
+</head>
+<body class="bg-background text-on-background min-h-screen flex items-center justify-center p-4 sm:p-8 relative overflow-hidden antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden">
+    <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[36rem] h-[36rem] rounded-full bg-primary-fixed/30 blur-3xl opacity-70"></div>
+    <div class="absolute -bottom-40 right-1/4 w-[28rem] h-[28rem] rounded-full bg-primary-container/15 blur-3xl opacity-60"></div>
+  </div>
+
+  <main class="relative z-10 w-full max-w-md">
+    <section class="bg-surface-container-lowest rounded-xl ambient-card-shadow border border-outline-variant/30 px-8 py-10 sm:px-10 sm:py-12">
+      <div class="flex flex-col items-center text-center mb-8">
+        <div class="w-12 h-12 rounded-full bg-surface-container-low border border-primary-container/30 flex items-center justify-center mb-4">
+          <span class="material-symbols-outlined text-primary-container text-[26px]" data-icon="graphic_eq">graphic_eq</span>
+        </div>
+        <span class="font-headline-sm text-headline-sm tracking-widest text-on-surface mb-6">AURA SOUND</span>
+        <h1 class="font-headline-lg-mobile text-headline-lg-mobile sm:font-headline-lg sm:text-headline-lg text-on-surface">Đăng Nhập</h1>
+      </div>
+
+      <form class="space-y-5" id="login-form" novalidate>
+        <div>
+          <label class="block font-label-md text-label-md text-on-surface-variant mb-2" for="username">
+            Tên người dùng
+          </label>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3.5 text-outline text-[20px] pointer-events-none" data-icon="person">person</span>
+            <input autocomplete="username" class="w-full bg-surface-container-low text-on-surface placeholder:text-outline/70 font-body-md text-body-md rounded-lg border border-transparent pl-11 pr-4 py-3 transition-colors duration-200 focus:bg-surface-container-lowest focus:border-primary-container focus:ring-0 focus:outline-none" id="username" name="username" placeholder="Nhập tên người dùng" required type="text" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block font-label-md text-label-md text-on-surface-variant mb-2" for="password">
+            Mật khẩu
+          </label>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3.5 text-outline text-[20px] pointer-events-none" data-icon="lock">lock</span>
+            <input autocomplete="current-password" class="w-full bg-surface-container-low text-on-surface placeholder:text-outline/70 font-body-md text-body-md rounded-lg border border-transparent pl-11 pr-4 py-3 transition-colors duration-200 focus:bg-surface-container-lowest focus:border-primary-container focus:ring-0 focus:outline-none" id="password" name="password" placeholder="Nhập mật khẩu" required type="password" />
+          </div>
+        </div>
+
+        <div class="flex items-center pt-1 justify-between">
+          <div class="flex items-center">
+            <input class="h-4 w-4 rounded border-outline text-primary-container focus:ring-primary-container/40 focus:ring-offset-0 cursor-pointer transition-colors" id="toggle-password" type="checkbox" />
+            <label class="ml-2.5 font-body-md text-body-md text-on-surface-variant cursor-pointer select-none" for="toggle-password">Ẩn / hiện mật khẩu</label>
+          </div>
+          <a class="font-label-lg text-label-lg text-primary hover:text-primary-container transition-colors" href="quenmatkhau.html">Quên mật khẩu?</a>
+        </div>
+
+        <div class="pt-3">
+          <button class="w-full py-3.5 px-6 rounded-lg bg-gradient-to-r from-primary-container via-primary-fixed-dim to-primary-container text-on-primary-fixed font-label-lg text-label-lg tracking-wider gold-cta-shadow hover:brightness-95 active:scale-[0.99] transition-all duration-200" type="submit">
+            ĐĂNG NHẬP
+          </button>
+        </div>
+
+        <p class="hidden text-center font-body-md text-body-md text-primary pt-1" id="form-feedback"></p>
+      </form>
+
+      <div class="mt-8 pt-6 border-t border-outline-variant/40 text-center">
+        <p class="font-body-md text-body-md text-on-surface-variant">
+          Chưa có tài khoản?
+          <a class="font-label-lg text-label-lg text-primary hover:text-primary-container transition-colors ml-1" href="dangky.html">
+            Đăng ký
+          </a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="scripts/dangnhap.js"></script>
+</body>
+</html>

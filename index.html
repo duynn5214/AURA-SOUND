@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html class="light" lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA SOUND — Không Gian Âm Nhạc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link rel="stylesheet" href="style/trangchu.css" />
+</head>
+<body class="min-h-screen flex flex-col font-['DM_Sans']">
+  <header class="sticky top-0 z-30 bg-[#fbf9f6]/90 backdrop-blur-md border-b border-[#d0c5af]/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="inline-flex items-center gap-2.5 shrink-0">
+        <span class="w-9 h-9 rounded-full bg-[#f5f3f0] border border-[#d0c5af]/60 flex items-center justify-center text-[#735c00]">
+          <span class="material-symbols-outlined text-xl">graphic_eq</span>
+        </span>
+        <span class="font-['Playfair_Display'] text-lg sm:text-xl font-semibold tracking-[0.14em] uppercase">AURA SOUND</span>
+      </a>
+
+      <form id="home-search-form" class="hidden md:flex flex-1 max-w-md items-center bg-white rounded-full pl-4 pr-1.5 py-1 border border-[#d0c5af]/60 shadow-2xs">
+        <span class="material-symbols-outlined text-[#7f7663] text-lg mr-2">search</span>
+        <input id="home-search-input" type="text" placeholder="Tìm bài hát, ca sĩ, tâm trạng..." class="w-full bg-transparent border-0 text-sm focus:outline-none focus:ring-0 placeholder:text-[#8c8475]" />
+        <button type="submit" class="px-4 py-1.5 rounded-full bg-[#f5f3f0] hover:bg-[#eae8e5] text-xs font-semibold text-[#735c00] transition">
+          Tìm
+        </button>
+      </form>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="aboutus.html" class="hidden sm:inline-block text-xs font-medium text-[#5b5548] hover:text-[#735c00] transition">About Us</a>
+        <div id="user-box" class="flex items-center gap-2.5 text-sm"></div>
+      </div>
+    </div>
+
+    <div class="md:hidden px-4 pb-3">
+      <form id="home-search-form-mobile" class="flex items-center bg-white rounded-full pl-3.5 pr-1.5 py-1 border border-[#d0c5af]/60">
+        <span class="material-symbols-outlined text-[#7f7663] text-lg mr-2">search</span>
+        <input id="home-search-input-mobile" type="text" placeholder="Tìm bài hát, ca sĩ..." class="w-full bg-transparent border-0 text-sm focus:outline-none focus:ring-0" />
+        <button type="submit" class="px-3 py-1 rounded-full bg-[#f5f3f0] text-xs font-semibold text-[#735c00]">Tìm</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-8 pt-6 sm:pt-8 space-y-10">
+    <section class="relative overflow-hidden rounded-3xl bg-white border border-[#d0c5af]/50 p-6 sm:p-10 shadow-xs">
+      <div class="relative z-10 max-w-2xl space-y-4">
+        <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#735c00] bg-[#fbf9f6] border border-[#d0c5af]/50 px-3 py-1 rounded-full">
+          <span class="material-symbols-outlined text-sm">auto_awesome</span>
+          Tuyển Chọn Mỗi Ngày
+        </span>
+        <h1 class="font-['Playfair_Display'] text-3xl sm:text-5xl font-semibold leading-tight text-[#1b1c1a]">
+          Âm thanh dịu êm cho <span class="italic font-normal text-[#735c00]">từng khoảnh khắc</span>
+        </h1>
+        <p class="text-sm sm:text-base text-[#5b5548] leading-relaxed">
+          Khám phá các bản nhạc lofi thư giãn, giai điệu acoustic và ca khúc Việt nổi bật — nghe thử nhanh 30 giây hoặc mở trang chi tiết để lưu yêu thích.
+        </p>
+
+        <div class="pt-2 flex flex-wrap gap-2" id="mood-pills">
+          <button type="button" class="aura-pill active" data-query="lofi chill">Lofi Chill</button>
+          <button type="button" class="aura-pill" data-query="acoustic guitar">Acoustic</button>
+          <button type="button" class="aura-pill" data-query="piano relax">Piano Thư Giãn</button>
+          <button type="button" class="aura-pill" data-query="nhac viet">Nhạc Việt</button>
+        </div>
+      </div>
+
+      <div class="pointer-events-none hidden lg:flex items-center justify-center w-64 h-64 rounded-full border border-[#d4af37]/25 bg-[#fbf9f6] absolute -right-10 -bottom-14">
+        <div class="w-40 h-40 rounded-full border border-[#d4af37]/35 flex items-center justify-center">
+          <span class="material-symbols-outlined text-5xl text-[#d4af37]/70">album</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="space-y-4">
+      <div class="flex items-baseline justify-between">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.16em] text-[#735c00] font-semibold">Gợi Ý Cho Bạn</p>
+          <h2 id="featured-title" class="font-['Playfair_Display'] text-2xl font-semibold">Lofi Chill</h2>
+        </div>
+      </div>
+      <div id="list-lofi" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-5"></div>
+    </section>
+
+    <section class="space-y-4">
+      <div class="flex items-baseline justify-between">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.16em] text-[#735c00] font-semibold">Giai Điệu Quen Thuộc</p>
+          <h2 class="font-['Playfair_Display'] text-2xl font-semibold">Nhạc Việt Nổi Bật</h2>
+        </div>
+      </div>
+      <div id="list-viet" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-5"></div>
+    </section>
+
+    <section class="space-y-4 pt-2">
+      <div class="flex items-center justify-between gap-4">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.16em] text-[#735c00] font-semibold">Phiên Hiện Tại</p>
+          <h2 class="font-['Playfair_Display'] text-2xl font-semibold">Lịch Sử Đã Nghe</h2>
+        </div>
+        <button id="clear-history-btn" type="button" class="px-3.5 py-1.5 rounded-full bg-white hover:bg-[#f5f3f0] border border-[#d0c5af]/60 text-xs font-medium text-[#5b5548] transition">
+          Xóa lịch sử
+        </button>
+      </div>
+      <div id="listen-history-list" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4"></div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <div class="fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur-md border-t border-[#d0c5af]/60">
+    <div class="max-w-6xl mx-auto px-4 sm:px-8 h-18 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-11 h-11 rounded-xl bg-[#f5f3f0] border border-[#d0c5af]/50 flex items-center justify-center text-[#735c00] shrink-0">
+          <span class="material-symbols-outlined text-xl">music_note</span>
+        </div>
+        <div class="min-w-0">
+          <p class="text-[11px] uppercase tracking-wider text-[#735c00] font-semibold">Trình Nghe Thử</p>
+          <p id="now-playing-text" class="text-sm font-medium text-[#1b1c1a] truncate">Chọn một bài hát để nghe thử 30 giây</p>
+        </div>
+      </div>
+
+      <button id="stop-btn" type="button" class="px-4 py-2 rounded-full bg-[#f5f3f0] hover:bg-[#eae8e5] text-xs font-semibold text-[#1b1c1a] border border-[#d0c5af]/60 shrink-0 transition">
+        Dừng phát
+      </button>
+    </div>
+  </div>
+
+  <script type="module" src="scripts/trangchu.js"></script>
+</body>
+</html>

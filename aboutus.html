@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html class="light" lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Về Chúng Tôi — AURA SOUND</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link rel="stylesheet" href="style/trangchu.css" />
+</head>
+<body class="min-h-screen flex flex-col font-['DM_Sans'] bg-[#fbf9f6] text-[#1b1c1a]">
+  <header class="sticky top-0 z-30 bg-[#fbf9f6]/90 backdrop-blur-md border-b border-[#d0c5af]/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="inline-flex items-center gap-2.5 shrink-0">
+        <span class="w-9 h-9 rounded-full bg-[#f5f3f0] border border-[#d0c5af]/60 flex items-center justify-center text-[#735c00]">
+          <span class="material-symbols-outlined text-xl">graphic_eq</span>
+        </span>
+        <span class="font-['Playfair_Display'] text-lg sm:text-xl font-semibold tracking-[0.14em] uppercase">AURA SOUND</span>
+      </a>
+
+      <nav class="flex items-center gap-5 text-sm font-medium text-[#5b5548]">
+        <a href="index.html" class="hover:text-[#735c00] transition">Trang chủ</a>
+        <a href="timkiem.html" class="hover:text-[#735c00] transition">Tìm kiếm</a>
+        <a href="aboutus.html" class="text-[#735c00] font-semibold">About Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-8 py-10 space-y-10">
+    <section class="rounded-3xl bg-white border border-[#d0c5af]/50 p-6 sm:p-10 space-y-4 shadow-xs">
+      <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#735c00] bg-[#fbf9f6] border border-[#d0c5af]/50 px-3 py-1 rounded-full">
+        <span class="material-symbols-outlined text-sm">headphones</span>
+        Câu Chuyện Dự Án
+      </span>
+      <h1 class="font-['Playfair_Display'] text-3xl sm:text-5xl font-semibold leading-tight">
+        Không gian nghe nhạc tối giản cho <span class="italic font-normal text-[#735c00]">nhịp sống chậm</span>
+      </h1>
+      <p class="text-sm sm:text-base text-[#5b5548] leading-relaxed max-w-3xl">
+        <strong>AURA SOUND</strong> là sản phẩm web âm nhạc xây dựng theo cấu trúc <strong>SPCK-Duy</strong>, tập trung vào giao diện sáng nhẹ tông kem và vàng gold, thao tác tìm kiếm nhanh, nghe thử 30 giây từ iTunes Search API và lưu trạng thái gọn gàng trên trình duyệt.
+      </p>
+    </section>
+
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <div class="aura-card">
+        <span class="material-symbols-outlined text-2xl text-[#735c00]">library_music</span>
+        <h2 class="font-['Playfair_Display'] text-lg font-semibold">Khám Phá Dễ Dàng</h2>
+        <p class="text-xs sm:text-sm text-[#5b5548] leading-relaxed">
+          Chọn nhanh theo tâm trạng, tìm theo tên bài hoặc nghệ sĩ và nghe thử trực tiếp không cần cài đặt phức tạp.
+        </p>
+      </div>
+
+      <div class="aura-card">
+        <span class="material-symbols-outlined text-2xl text-[#735c00]">history</span>
+        <h2 class="font-['Playfair_Display'] text-lg font-semibold">Lưu Lịch Sử Phiên</h2>
+        <p class="text-xs sm:text-sm text-[#5b5548] leading-relaxed">
+          Các bài vừa nghe thử trong phiên làm việc được lưu vào <code>sessionStorage</code> để xem lại hoặc phát tiếp nhanh chóng.
+        </p>
+      </div>
+
+      <div class="aura-card">
+        <span class="material-symbols-outlined text-2xl text-[#735c00]">favorite</span>
+        <h2 class="font-['Playfair_Display'] text-lg font-semibold">Cá Nhân Hóa Gọn Gàng</h2>
+        <p class="text-xs sm:text-sm text-[#5b5548] leading-relaxed">
+          Quản lý tài khoản, danh sách yêu thích và bình luận từng bài hát trực tiếp qua bộ nhớ cục bộ của trình duyệt.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="scripts/footer.js"></script>
+</body>
+</html> 

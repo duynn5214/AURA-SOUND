@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html class="light" lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quên Mật Khẩu — AURA SOUND</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link rel="stylesheet" href="style/quenmatkhau.css" />
+</head>
+<body class="bg-background text-on-background min-h-screen flex items-center justify-center p-4 sm:p-6 relative overflow-hidden antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+  <!-- Gentle Gold Ambient Glow -->
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 flex items-center justify-center overflow-hidden">
+    <div class="w-[34rem] h-[34rem] rounded-full bg-primary-container/15 blur-3xl"></div>
+  </div>
+
+  <!-- Centered Luxury Card -->
+  <main class="relative z-10 w-full max-w-md bg-surface-container-lowest border border-outline-variant/40 rounded-xl ambient-card-shadow p-8 sm:p-10">
+    <!-- 1) AURA SOUND Brand Logo with Gold Soundwave Icon -->
+    <div class="flex flex-col items-center text-center mb-8">
+      <div class="inline-flex items-center gap-2.5 mb-6">
+        <span class="material-symbols-outlined text-primary-container text-[28px]" data-icon="graphic_eq">graphic_eq</span>
+        <span class="font-headline-md text-headline-md text-on-surface tracking-tight font-semibold">AURA SOUND</span>
+      </div>
+      <!-- 2) Heading -->
+      <h1 class="font-headline-lg-mobile text-headline-lg-mobile sm:font-headline-lg sm:text-headline-lg text-on-surface mb-3">
+        Quên Mật Khẩu
+      </h1>
+      <!-- 3) Concise Subtitle -->
+      <p class="font-body-md text-body-md text-on-surface-variant max-w-xs">
+        Nhập địa chỉ email đã đăng ký để nhận liên kết khôi phục mật khẩu.
+      </p>
+    </div>
+
+    <!-- Form -->
+    <form class="space-y-6" id="forgot-password-form" novalidate>
+      <!-- 4) Input Field -->
+      <div>
+        <label class="block font-label-md text-label-md text-on-surface-variant mb-2" for="email-input">
+          Địa chỉ Email / Gmail
+        </label>
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined absolute left-3.5 text-outline text-[20px] pointer-events-none" data-icon="mail">mail</span>
+          <input autocomplete="email" class="w-full bg-surface-container-low text-on-surface placeholder:text-outline/70 font-body-md text-body-md rounded-lg border border-transparent pl-11 pr-4 py-3 transition-colors duration-200 focus:outline-none focus:border-primary-container focus:ring-0" id="email-input" name="email" placeholder="nhap-email@gmail.com" required type="email" />
+        </div>
+        <p class="hidden mt-2 font-label-md text-label-md text-error" id="email-error">
+          Vui lòng nhập địa chỉ email hợp lệ.
+        </p>
+      </div>
+
+      <!-- 5) Prominent Gold CTA Button -->
+      <button class="w-full bg-primary-container hover:bg-primary-fixed-dim active:scale-[0.99] text-on-primary-fixed font-label-lg text-label-lg py-3.5 px-6 rounded-lg transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer" type="submit">
+        <span>GỬI YÊU CẦU</span>
+      </button>
+    </form>
+
+    <!-- Inline Success Feedback -->
+    <div class="hidden mt-6 p-4 rounded-lg bg-surface-container-low border border-primary-container/40 text-center" id="success-message">
+      <div class="flex justify-center mb-1.5">
+        <span class="material-symbols-outlined text-primary text-[22px]" data-icon="mark_email_read">mark_email_read</span>
+      </div>
+      <p class="font-body-md text-body-md text-on-surface">
+        Liên kết khôi phục mật khẩu đã được gửi đến <span class="font-medium text-primary" id="submitted-email"></span>.
+      </p>
+    </div>
+
+    <!-- 6) Subtle Divider & Bottom Link -->
+    <div class="mt-8 pt-6 border-t border-outline-variant/40 text-center">
+      <a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-primary hover:text-primary-container transition-colors duration-200" href="dangnhap.html">
+        <span class="material-symbols-outlined text-[18px]" data-icon="arrow_back">arrow_back</span>
+        <span>Quay lại Đăng nhập</span>
+      </a>
+    </div>
+  </main>
+
+  <script src="scripts/quenmatkhau.js"></script>
+</body>
+</html>
